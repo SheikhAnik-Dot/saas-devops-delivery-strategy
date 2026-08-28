@@ -16,7 +16,7 @@ from typing import Any
 
 SERVICE_NAME = "saas-devops-demo"
 DEFAULT_VERSION = "1.0.0"
-HOST = os.getenv("HOST", "0.0.0.0")
+HOST = os.getenv("HOST", "127.0.0.1")
 PORT = int(os.getenv("PORT", "8080"))
 VERSION = os.getenv("APP_VERSION", DEFAULT_VERSION)
 
