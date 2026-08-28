@@ -10,4 +10,4 @@ After this repository is pushed to GitHub, protect the `main` branch with these 
 6. Block force pushes and branch deletion.
 7. Apply the rule to administrators where appropriate.
 
-Replace the placeholder owner in `.github/CODEOWNERS` with the GitHub username or team responsible for workflow and infrastructure changes.
+After publication, optionally add a `.github/CODEOWNERS` file using the real GitHub username or team responsible for workflow and infrastructure changes.

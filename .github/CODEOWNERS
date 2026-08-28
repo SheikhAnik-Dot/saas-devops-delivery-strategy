@@ -1,4 +1,0 @@
-# Replace @repository-owner after publishing the repository.
-.github/workflows/ @repository-owner
-infrastructure/ @repository-owner
-Dockerfile @repository-owner
