@@ -1,2 +1,4 @@
+Snapshot note: branch pointers were exported immediately before the final evidence-snapshot commit.
+
   feature/operational-readiness 26f9664 Document deployment readiness signal
-* main                          86fbaee Refresh validation evidence after end-to-end smoke test
+* main                          1c56e05 Prepare repository governance guidance for GitHub publication

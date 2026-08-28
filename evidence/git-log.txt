@@ -1,4 +1,8 @@
-* 86fbaee (HEAD -> main) Refresh validation evidence after end-to-end smoke test
+Snapshot note: this Git history was exported immediately before the final evidence-snapshot commit.
+
+* 1c56e05 (HEAD -> main) Prepare repository governance guidance for GitHub publication
+* 822e7ea Use loopback as secure local bind default
+* 35f6be1 Refresh validation evidence after end-to-end smoke test
 * 743deab Add exported Git and local validation evidence
 * 9ec0766 (tag: v1.0.0) Prepare version 1.0.0 assessment release
 * af8e3dc Automate release checks and document operational guardrails
