@@ -44,6 +44,9 @@ jobs:
       - name: Static security analysis
         run: bandit -r app -q
 
+      - name: Verify release artefacts
+        run: python scripts/verify_release.py
+
       - name: Test with coverage gate
         run: pytest --cov=app --cov-report=term-missing --cov-fail-under=85
 
