@@ -18,3 +18,20 @@ python -m app.server
 ```
 
 Then open `http://localhost:8080/health`.
+
+## Container workflow
+
+Build and run only the application:
+
+```bash
+docker build -t saas-devops-demo:local .
+docker run --rm -p 8080:8080 -e APP_VERSION=1.0.0 saas-devops-demo:local
+```
+
+Run the application with a local Prometheus scraper:
+
+```bash
+docker compose up --build
+```
+
+The application uses a non-root user. The Compose service also drops Linux capabilities, prevents privilege escalation and mounts its root filesystem read-only.
