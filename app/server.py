@@ -15,7 +15,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 
 SERVICE_NAME = "saas-devops-demo"
-DEFAULT_VERSION = "0.1.0"
+DEFAULT_VERSION = "1.0.0"
 HOST = os.getenv("HOST", "0.0.0.0")
 PORT = int(os.getenv("PORT", "8080"))
 VERSION = os.getenv("APP_VERSION", DEFAULT_VERSION)
