@@ -9,6 +9,7 @@ The application is intentionally small. The assessment evidence is the delivery 
 - `GET /` - service information
 - `GET /health` - health signal for deployment checks
 - `GET /version` - deployable version information
+- `GET /ready` - readiness signal for controlled traffic switching
 - `GET /metrics` - Prometheus-compatible request counters
 
 ## Run locally

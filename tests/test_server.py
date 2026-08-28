@@ -81,3 +81,11 @@ def test_live_404(live_server: str) -> None:
     with pytest.raises(urllib.error.HTTPError) as exc_info:
         urllib.request.urlopen(f"{live_server}/does-not-exist", timeout=2)
     assert exc_info.value.code == 404
+
+
+def test_readiness_route() -> None:
+    status, _, body = route("/ready")
+    payload = decode_json(body)
+    assert status == 200
+    assert payload["status"] == "ready"
+    assert payload["version"]

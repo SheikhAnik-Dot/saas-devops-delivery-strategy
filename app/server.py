@@ -57,6 +57,16 @@ def route(path: str) -> tuple[int, str, bytes]:
         body = _json_bytes({"service": SERVICE_NAME, "version": VERSION})
         return HTTPStatus.OK, "application/json", body
 
+    if path == "/ready":
+        body = _json_bytes(
+            {
+                "service": SERVICE_NAME,
+                "status": "ready",
+                "version": VERSION,
+            }
+        )
+        return HTTPStatus.OK, "application/json", body
+
     if path == "/metrics":
         with _LOCK:
             total = sum(_REQUESTS.values())
