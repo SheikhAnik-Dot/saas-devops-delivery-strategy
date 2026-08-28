@@ -4,7 +4,7 @@ TaggerDate: Fri Aug 28 20:43:22 2026 +0000
 
 SaaS DevOps assessment release v1.0.0
 
-commit 9ec07667f318298984001375fe153f473eac4898 (HEAD -> main, tag: v1.0.0)
+commit 9ec07667f318298984001375fe153f473eac4898 (tag: v1.0.0)
 Author:     DevOps Student <devops.student@example.invalid>
 AuthorDate: Fri Aug 28 20:43:22 2026 +0000
 Commit:     DevOps Student <devops.student@example.invalid>

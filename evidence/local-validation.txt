@@ -1,12 +1,28 @@
 Local validation performed before handoff
-Date (UTC): 2026-08-28T20:43:31Z
+Date (UTC): 2026-08-28T20:44:32Z
 
-pytest -q
+python -m compileall -q app scripts
+PASS
+
+pytest --cov=app --cov-report=term-missing --cov-fail-under=85 -q
 ........                                                                 [100%]
-8 passed in 1.06s
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+app/__init__.py       0      0   100%
+app/server.py        64      8    88%   114-121, 125
+-----------------------------------------------
+TOTAL                64      8    88%
+Required test coverage of 85% reached. Total coverage: 87.50%
+8 passed in 1.09s
 
 python scripts/verify_release.py
 Release candidate 1.0.0 contains all required assessment artefacts.
 
-CI YAML parse
-Parsed workflow keys: name, True, permissions, concurrency, jobs
+CI YAML parse with PyYAML
+PASS - parsed workflow mapping with 5 top-level keys
+
+Runtime smoke test on alternate local port
+Smoke test passed for http://127.0.0.1:18081

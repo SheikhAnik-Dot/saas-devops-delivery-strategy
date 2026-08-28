@@ -1,4 +1,6 @@
-* 9ec0766 (HEAD -> main, tag: v1.0.0) Prepare version 1.0.0 assessment release
+* 86fbaee (HEAD -> main) Refresh validation evidence after end-to-end smoke test
+* 743deab Add exported Git and local validation evidence
+* 9ec0766 (tag: v1.0.0) Prepare version 1.0.0 assessment release
 * af8e3dc Automate release checks and document operational guardrails
 * b88e5d7 Define reproducible AWS infrastructure with Terraform
 * b2bb91a Add CI quality gates and repository governance controls
