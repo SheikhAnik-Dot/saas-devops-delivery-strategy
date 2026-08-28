@@ -1,0 +1,12 @@
+* 9ec0766 (HEAD -> main, tag: v1.0.0) Prepare version 1.0.0 assessment release
+* af8e3dc Automate release checks and document operational guardrails
+* b88e5d7 Define reproducible AWS infrastructure with Terraform
+* b2bb91a Add CI quality gates and repository governance controls
+*   3be269c Merge feature/operational-readiness
+|\  
+| * 26f9664 (feature/operational-readiness) Document deployment readiness signal
+| * 26be353 Add readiness endpoint for controlled deployments
+|/  
+* 73ec520 Containerise the service with hardened runtime defaults
+* edc7c7c Add automated unit and HTTP endpoint tests
+* 9c52d93 Initialise SaaS demonstration service

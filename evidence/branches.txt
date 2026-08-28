@@ -1,0 +1,2 @@
+  feature/operational-readiness 26f9664 Document deployment readiness signal
+* main                          9ec0766 Prepare version 1.0.0 assessment release

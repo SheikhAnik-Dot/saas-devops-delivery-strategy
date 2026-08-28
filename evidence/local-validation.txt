@@ -1,0 +1,12 @@
+Local validation performed before handoff
+Date (UTC): 2026-08-28T20:43:31Z
+
+pytest -q
+........                                                                 [100%]
+8 passed in 1.06s
+
+python scripts/verify_release.py
+Release candidate 1.0.0 contains all required assessment artefacts.
+
+CI YAML parse
+Parsed workflow keys: name, True, permissions, concurrency, jobs
