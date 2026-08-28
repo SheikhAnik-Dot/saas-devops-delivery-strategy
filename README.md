@@ -36,3 +36,7 @@ docker compose up --build
 ```
 
 The application uses a non-root user. The Compose service also drops Linux capabilities, prevents privilege escalation and mounts its root filesystem read-only.
+
+## Infrastructure as Code
+
+The `infrastructure/` directory contains a Terraform reference architecture for an AWS ECS Fargate deployment with an Application Load Balancer, central logs, health checks, autoscaling and mandatory ownership/cost tags. The configuration is evidence of the proposed operating model and is not automatically applied to a paid cloud account.
