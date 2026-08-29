@@ -9,7 +9,7 @@ import json
 import os
 import threading
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
@@ -48,7 +48,7 @@ def route(path: str) -> tuple[int, str, bytes]:
             {
                 "service": SERVICE_NAME,
                 "status": "healthy",
-                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "timestamp": datetime.now(UTC).isoformat(),
             }
         )
         return HTTPStatus.OK, "application/json", body
